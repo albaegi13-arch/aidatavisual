@@ -1,0 +1,6 @@
+{
+  "name": "JOB잡자",
+  "description": "취약계층(청년, 경력단절 여성, 장애인 등)을 위한 디지털 트윈 및 마이데이터 기반 맞춤형 일자리 큐레이션 서비스",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
